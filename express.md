@@ -84,7 +84,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 * view engine 缺省状态下默认的模板引擎
 * views 模板目录地址，默认为”process.cwd() + ‘/views’”
 
-`app.set()` `app.get()`X2 `app.use()` 
+`app.set()` `app.get()`X2 `app.use()` `app.listen()`
 ```javascript
 var express = require('express');
 var app = express();
