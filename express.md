@@ -73,12 +73,24 @@ express.static 是 Express 内置的唯一一个中间件。是基于 serve-stat
 app.use(express.static(path.join(__dirname, 'public')));
 ```
 ## 2. Application
-`app.set()` `app.get()` `app.use()`
+以下的设置选项将为您展示如何改变Express的行为：
+
+* env 运行时环境，默认为process.env.NODE_ENV（NODE_ENV环境变量）或者”development”;
+* trust proxy 激活反向代理模式，默认为未激活；
+* jsonp callback name JSON回调函数替换体，默认为空；
+* case sensitive routing 用于激活路由大小写敏感，默认为未激活，”/Foo”和”/foo”是相同对待的；
+* strict routing 激活严格路由模式，默认”/foo”和”/foo/”是相同对待的；
+* view cache 激活模板引擎编译缓存，在生产模式默认是开启的；
+* view engine 缺省状态下默认的模板引擎
+* views 模板目录地址，默认为”process.cwd() + ‘/views’”
+
+`app.set()` `app.get()`X2 `app.use()` 
 ```javascript
 var express = require('express');
 var app = express();
 app.set('views', path.join(__dirname, 'views'));
 if (app.get('env') === 'development');
+app.get("/", function)
 app.use('/', routes);
 ```
 ## 3. Request
