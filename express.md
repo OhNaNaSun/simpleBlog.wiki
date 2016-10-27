@@ -84,7 +84,7 @@ app.use('/', routes);
 ## 3. Request
 `req.body` `req.query` `req.flash()`(使用中间件) `req.session`(使用中间件)
 ## 4. Response
-`res.render()` `res.redirect()` 
+`res.render()` `res.redirect()` `res.status()`
 ## 5. Router
 `router.get()` `router.post()`
 ```javascript
