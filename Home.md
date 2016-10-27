@@ -10,7 +10,7 @@
 app.set('views', path.join(__dirname, 'views'));
 ```
 
-## http
+## HTTP
 >要使用HTTP服务器或客户端功能
 
 ### http.createServer([requestListener])
