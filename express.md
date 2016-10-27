@@ -64,3 +64,30 @@ Express 是一个自身功能极简，**完全是由路由和中间件构成一�
 
 
 使用可选则挂载路径，可在应用级别或路由级别装载中间件。另外，你还可以同时装在一系列中间件函数，从而在一个挂载点上创建一个子中间件栈。
+
+# Express中常用的方法
+
+## 1. express()
+express.static 是 Express 内置的唯一一个中间件。是基于 serve-static 开发的，负责托管 Express 应用内的静态资源。
+```javascript
+app.use(express.static(path.join(__dirname, 'public')));
+```
+## 2. Application
+`app.set()` `app.get()` `app.use()`
+```javascript
+var express = require('express');
+var app = express();
+app.set('views', path.join(__dirname, 'views'));
+if (app.get('env') === 'development');
+app.use('/', routes);
+```
+## 3. Request
+`req.body` `req.query` `req.flash()`(使用中间件) `req.session`(使用中间件)
+## 4. Response
+`res.render()` `res.redirect()` 
+## 5. Router
+`router.get()` `router.post()`
+```javascript
+var express = require('express');
+var router = express.Router();
+```
